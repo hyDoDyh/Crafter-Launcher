@@ -87,8 +87,8 @@ bool Launcher::launch(QString mc,launchArguments &arg){
         return false;
     }
     QJsonObject obj = doc.object();
+    arg.assetIndex = obj["assets"].toString();
     QJsonObject arguments = obj["arguments"].toObject();
-
     QProcess *process = new QProcess(this);
     for(QJsonValue value : arguments["default-user-jvm"].toArray()){
         if(value.isString()){
@@ -191,6 +191,7 @@ bool Launcher::launch(QString mc,launchArguments &arg){
     arg.classPath = cp;
     for(int i = 0;i < args.size();i++){
         args[i] = arg.get(args[i]);
+        qDebug()<<args[i];
     }
 
     connect(process, &QProcess::readyReadStandardOutput, this, [=]() {
