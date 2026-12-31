@@ -34,7 +34,7 @@
   <widget class="QPushButton" name="RefreshButton">
    <property name="geometry">
     <rect>
-     <x>90</x>
+     <x>190</x>
      <y>90</y>
      <width>151</width>
      <height>61</height>
@@ -52,7 +52,7 @@
     <rect>
      <x>90</x>
      <y>160</y>
-     <width>221</width>
+     <width>361</width>
      <height>501</height>
     </rect>
    </property>
@@ -64,7 +64,7 @@
      <rect>
       <x>0</x>
       <y>0</y>
-      <width>219</width>
+      <width>359</width>
       <height>499</height>
      </rect>
     </property>
@@ -146,52 +146,6 @@
     <property name="text">
      <string>下载</string>
     </property>
-   </widget>
-  </widget>
-  <widget class="QCheckBox" name="checkBox">
-   <property name="geometry">
-    <rect>
-     <x>260</x>
-     <y>100</y>
-     <width>60</width>
-     <height>16</height>
-    </rect>
-   </property>
-   <property name="text">
-    <string>正式版</string>
-   </property>
-  </widget>
-  <widget class="QCheckBox" name="checkBox_2">
-   <property name="geometry">
-    <rect>
-     <x>260</x>
-     <y>120</y>
-     <width>60</width>
-     <height>16</height>
-    </rect>
-   </property>
-   <property name="text">
-    <string>预发布版</string>
-   </property>
-  </widget>
-  <widget class="QTabWidget" name="tabWidget">
-   <property name="geometry">
-    <rect>
-     <x>330</x>
-     <y>120</y>
-     <width>120</width>
-     <height>481</height>
-    </rect>
-   </property>
-   <widget class="QWidget" name="tab_3">
-    <attribute name="title">
-     <string>Tab 1</string>
-    </attribute>
-   </widget>
-   <widget class="QWidget" name="tab_4">
-    <attribute name="title">
-     <string>Tab 2</string>
-    </attribute>
    </widget>
   </widget>
  </widget>
